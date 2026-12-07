@@ -1,1 +1,1 @@
-{"ok": true, "soc": 51.0, "ac_on": false, "charge_w": 0.0, "discharge_w": 160.2, "load_w": 99.0, "solar_w": 0.0, "guard": null, "updated": "2026-12-07T00:24:09Z", "pmessages": ["monitor pass done"], "source": "gh"}
+{"ok": true, "soc": 83.0, "ac_on": false, "charge_w": 1540.0, "discharge_w": 0.0, "load_w": 250.0, "solar_w": 1686.0, "guard": null, "updated": "2026-12-07T08:48:59Z", "pmessages": ["monitor pass done"], "source": "gh"}
